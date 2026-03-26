@@ -1,0 +1,19 @@
+# Node modules (ignore all)
+node_modules/
+
+# Environment files
+.env
+admin/.env
+backend/.env
+frontend/.env
+
+# Build folders
+dist/
+build/
+
+# Logs
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
